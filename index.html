@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Festival Gamer 2026</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Festival Gamer 2026</h1>
+            <p>Competencia, creatividad y videojuegos en una sola jornada.</p>
+            <ul class="menu">
+                <li><a href="#torneos">Torneos</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#registro">Registro</a></li>
+            </ul>
+        </header>
+        <img class="portada" src="images/portada.jpg" alt="Festival Gamer 2026">
+        <section id="torneos">
+            <h2>Torneos destacados</h2>
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <img src="images/valorant.jpg" alt="Torneo de Valorant">
+                    <h3>Valorant</h3>
+                    <p>Forma tu equipo y demuestra coordinación y estrategia.</p>
+                    <a href="#">Ver detalles</a>
+                </article>
+                <article class="tarjeta">
+                    <img src="images/fifa.jpg" alt="Torneo de FIFA">
+                    <h3>FIFA</h3>
+                    <p>Compite en partidos rápidos y alcanza la gran final.</p>
+                    <a href="#">Ver detalles</a>
+                </article>
+                <article class="tarjeta">
+                    <img src="images/minecraft.jpg" alt="Reto de Minecraft">
+                    <h3>Minecraft</h3>
+                    <p>Construye una propuesta creativa en tiempo limitado.</p>
+                    <a href="#">Ver detalles</a>
+                </article>
+            </div>
+        </section>
+        <h2 id="horarios">Horarios</h2>
+        <table>
+            <tr>
+                <th>Torneo</th>
+                <th>Hora</th>
+                <th>Lugar</th>
+            </tr>
+            <tr>
+                <td>Valorant</td>
+                <td>09:00</td>
+                <td>Laboratorio 1</td>
+            </tr>
+            <tr>
+                <td>FIFA</td>
+                <td>11:00</td>
+                <td>Laboratorio 2</td>
+            </tr>
+            <tr>
+                <td>Minecraft</td>
+                <td>14:00</td>
+                <td>Laboratorio 1</td>
+            </tr>
+        </table>
+        <h2 id="registro">Inscripción</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+            <br>
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo">
+            <br>
+            <label for="torneo">Torneo:</label>
+            <select id="torneo" name="torneo">
+                <option>Valorant</option>
+                <option>FIFA</option>
+                <option>Minecraft</option>
+            </select>
+            <br>
+            <button type="submit">Registrarme</button>
+        </form>
+    </body>
+    <footer>
+        <p>Festival Gamer 2026</p>
+    </footer>
+</html>
